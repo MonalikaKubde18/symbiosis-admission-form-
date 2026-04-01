@@ -1,0 +1,34 @@
+input, select{
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border-radius: 5px;
+border: 1px solid gray;
+}
+
+button{
+width: 100%;
+padding: 10px;
+background-color: #007BFF;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+button:hover{
+background-color: #0056b3;
+}
+
+h2{
+text-align: center;
+color: #333;
+}
+
+body{
+background-image: url("C:\\Users\\ASUS\\OneDrive\\Pictures\\Screenshots\\Screenshot 2026-03-10 104017.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 100vh;
+}
